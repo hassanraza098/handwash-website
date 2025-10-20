@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Honda Showroom</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <style>
+    .a1 {
+      background-color: black;
+      border: solid 2px white;
+      color: white;
+      font-family: cursive;
+      font-weight: 100;
+      height: 100px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .a2 {
+      height: 168px;
+      width: 168px;
+      object-fit: contain;
+      position: absolute;
+      left: 0px;
+    }
+    .a3{
+      color: #00ffbb;
+    }
+    .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+}
+  .card-img-top {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+  }
+  @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #f0f0f0, #dcdcdc);
+}
+
+.glass-footer {
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 -2px 30px rgba(0, 0, 0, 0.1);
+  color: #333;
+  padding: 50px 20px 20px;
+}
+
+.glass-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.glass-box {
+  flex: 1 1 250px;
+}
+
+.glass-box h2 {
+  color: #000;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.glass-box p,
+.glass-box a {
+  color: #444;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.glass-box a:hover {
+  color: #0077ff;
+  text-decoration: underline;
+}
+
+.glass-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.glass-box li {
+  margin-bottom: 10px;
+}
+.glass-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  padding-top: 15px;
+  margin-top: 30px;
+  font-size: 13px;
+  color: #666;
+}
+
+@media (max-width: 768px) {
+  .glass-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .glass-box {
+    text-align: center;
+  }
+}
+.center-navbar {
+  background-color:white;
+  padding: 5px 0;
+  text-align: center;
+}
+
+.center-navbar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  gap: 40px;
+}
+
+.center-navbar ul li a {
+  text-decoration: none;
+  color: #2a2929;
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+  </style>
+</head>
+<body>
+
+  <div class="a1">
+    <img class="a2" src="logo.jpg" alt="Honda Logo">
+    <h1 class="a3">HONDA SHOWROOM !</h1>
+  </div>
+
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+        <ul class="navbar-nav mb-2 mb-lg-0">
+          <li class="nav-item mx-3">
+            <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+          </li>
+           <li class="nav-item mx-3">
+            <a class="nav-link" href="About us.html">About Us</a>
+          </li>
+          <li class="nav-item mx-3">
+            <a class="nav-link" href="Service.html">Service</a>
+          </li>
+             <li class="nav-item mx-3">
+            <a class="nav-link" href="Contact.html">Contact</a>
+          </li>
+      </div>
+    </div>
+  </nav>
+
+<div style="display: flex; gap: 100px; flex-wrap: nowrap; overflow-x: auto; padding: 10px;">
+    
+  <div class="card" style="width: 18rem;">
+    <img src="125 pic.webp" class="card-img-top" alt="Honda 125">
+    <div class="card-body text-center">
+      <h5 class="card-title">HONDA 125</h5>
+      <p class="card-text">Honda 125 combines performance, durability, and fuel efficiency with a powerful 125cc engine and reliable design, making it perfect for city commuting and long-distance rides.</p>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#infoModal1">
+        Learn More
+      </button>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem;">
+    <img src="Honda-Civic.webp " class="card-img-top" alt="Honda 125">
+    <div class="card-body text-center">
+      <h5 class="card-title">HONDA CIVIC</h5>
+      <p class="card-text">The Honda Civic is a stylish and reliable sedan with a powerful 1.5L turbo engine, advanced safety features, excellent fuel economy, and a comfortable, tech-rich interior.</p>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#infoModal2">
+        Learn More
+      </button>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem;">
+    <img src="honda brv.jpg" class="card-img-top" alt="Honda 125">
+    <div class="card-body text-center">
+      <h5 class="card-title">HONDA BR-V</h5>
+      <p class="card-text">Honda BR-V is a versatile compact SUV with a 1.5L engine, seating for seven, good fuel efficiency, and modern safety features—perfect for families looking for comfort and style.</p>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#infoModal3">
+        Learn More
+      </button>
+    </div>
+  </div>
+
+  <div class="card" style="width: 18rem;">
+    <img src="honda hrv.jpg" class="card-img-top" alt="Honda 125">
+    <div class="card-body text-center">
+      <h5 class="card-title">HONDA HR-V</h5>
+      <p class="card-text">Honda HR-V is a stylish and practical compact SUV with a efficient 1.5L engine, versatile interior, and advanced safety features, perfect for city and highway driving.</p>
+      <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#infoModal4">
+        Learn More
+      </button>
+    </div>
+  </div>
+
+</div>
+
+<div class="modal fade" id="infoModal1" tabindex="-1" aria-labelledby="infoModalLabel1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="infoModalLabel1">Honda 125 Details</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Honda 125 offers excellent fuel efficiency, a reliable 125cc engine, and a smooth riding experience.</p>
+        <ul>
+          <li>Powerful 125cc 4-stroke engine</li>
+          <li>Fuel efficiency up to 45 km/l</li>
+          <li>Durable & low maintenance</li>
+          <li>Comfortable for city & highway rides</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <a href="https://www.honda.com.pk/motorcycles/cg125" target="_blank" class="btn btn-primary">Visit Official Site</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="infoModal2" tabindex="-1" aria-labelledby="infoModalLabel2" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="infoModalLabel2">Honda 125 Details</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Honda Civic offers impressive fuel efficiency, a powerful 1.5L turbo engine, and a smooth, comfortable driving experience.
+
+</p>
+        <ul>
+          <li>Powerful 1.5L turbocharged engine</li>
+          <li>Advanced fuel efficiency technology</li>
+          <li>Stylish and durable design</li>
+          <li>Comfortable for city and highway drives</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <a href="https://www.honda.com.pk/motorcycles/cg125" target="_blank" class="btn btn-primary">Visit Official Site</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="infoModal3" tabindex="-1" aria-labelledby="infoModalLabel3" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="infoModalLabel3">Honda 125 Details</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Honda BR-V offers great fuel efficiency, a robust 1.5L engine, and a smooth, comfortable ride for family and adventure trips.</p>
+        <ul>
+          <li>Powerful 1.5L SOHC i-VTEC engine</li>
+          <li>Efficient fuel consumption</li>
+          <li>Stylish and spacious design</li>
+          <li>Comfortable for city and off-road drives</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <a href="https://www.honda.com.pk/motorcycles/cg125" target="_blank" class="btn btn-primary">Visit Official Site</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="infoModal4" tabindex="-1" aria-labelledby="infoModalLabel4" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="infoModalLabel4">Honda 125 Details</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Honda HRV offers great fuel efficiency, a reliable 1.5L engine, and a smooth, comfortable driving experience..</p>
+        <ul>
+          <li>Efficient 1.5L 4-cylinder engine</li>
+          <li>Good fuel economy for its class</li>
+          <li>Stylish, durable, and spacious interior</li>
+          <li>Comfortable for city and highway drives</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <a href="https://www.honda.com.pk/motorcycles/cg125" target="_blank" class="btn btn-primary">Visit Official Site</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer class="glass-footer">
+  <div class="glass-container">
+    <div class="glass-box">
+      <h2>About Us</h2>
+    <p>
+       "We are creative developers who build modern, responsive websites. Every design is crafted to perfection!"
+      </p>
+    </div>
+
+    <div class="glass-box">
+      <h2>Quick Links</h2>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="glass-box">
+      <h2>Contact</h2>
+      <p>Email: hn3728289@gmail.com</p>
+      <p>Phone: +92-031-53519937</p>
+    </div>
+  </div>
+  <div class="glass-bottom">
+    <p>&copy ; 2025 MyWebsite.&copy;</p>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+</body>
+</html>
